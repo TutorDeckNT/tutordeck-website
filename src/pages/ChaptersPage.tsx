@@ -80,6 +80,20 @@ const chapterData: Chapter[] = [
 
 const launchingChapterData: Chapter[] = [
     {
+        name: 'Dawson High School',
+        location: 'Pearland, TX',
+        lead: 'Binita Halder',
+        img: 'https://resources.finalsite.net/images/f_auto,q_auto/v1684441415/pearlandisdorg/icqeel6xnolko24e95ba/Dawson_Logo.png',
+        logo: true,
+    },
+    {
+        name: 'Obra D. Tompkins High School',
+        location: 'Katy, TX',
+        lead: 'Shree Veruva',
+        img: 'https://resources.finalsite.net/images/f_auto,q_auto/v1744117969/katyisdorg/n6duhj5lz2w1wch9b1ae/oths.png',
+        logo: true,
+    },
+    {
         name: 'V.R. Eaton High School',
         location: 'Fort Worth, TX',
         img: 'https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1639761643/nisdtxorg/aqy12panyz6ochexozzu/EatonDedicationProgram.jpg'
